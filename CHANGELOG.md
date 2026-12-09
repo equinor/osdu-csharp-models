@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.5](https://github.com/equinor/osdu-csharp-models/compare/v1.1.4...v1.1.5) (2026-12-08)
+
+
+### Dependencies
+
+* bump the github-actions group with 3 updates ([#42](https://github.com/equinor/osdu-csharp-models/issues/42)) ([698659b](https://github.com/equinor/osdu-csharp-models/commit/698659b396d31007501f2970ea0952e5bd76390f))
+
 ## [1.1.4](https://github.com/equinor/osdu-csharp-models/compare/v1.1.3...v1.1.4) (2026-11-24)
 
 
